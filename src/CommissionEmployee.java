@@ -6,7 +6,7 @@ public class CommissionEmployee extends Object
     private final String firstName;
     private final String lastName;
     private final String socialSecurityNumber;
-    private final double grossSales;
+    private double grossSales;
     private double commissionRate;
 
     //fice-argument constructor
@@ -80,7 +80,7 @@ public class CommissionEmployee extends Object
         return commissionRate * grossSales;
     }
 
-    // return string represenation of commissionEmployee object
+    // return string representation of commissionEmployee object
     @Override //indicates that this function overrides a superclass methode
     public String toString()
     {
